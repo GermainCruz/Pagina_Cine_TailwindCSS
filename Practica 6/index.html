@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cineplanet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!--<link rel="stylesheet" href="estilos.css">-->
+    
+    <link rel="stylesheet" href="estilos.css?v=1.0.0">
+
+</head>
+
+ <!--Cuando cambias a modo a oscuro no da, tengo que cambiar algo del CSS para que recién pueda dar
+     la página original está con el código está aquí
+    https://www.youtube.com/watch?v=fOBE7fSqFVQ&t=84s
+ -->
+
+<body class="bg-gray-50 light-mode">
+
+    <div class="mx-auto">
+        <nav class="bg-blue-950 flex justify-between lg:justify-start items-center">
+            <div class="logo p-2 w-1/6">
+                <img src="https://cdn6.aptoide.com/imgs/c/0/e/c0e3627c70e43ad5abf3925cc0afaa15_fgraphic.jpg" width="150" alt="">
+            </div>
+
+            <div class="links flex-grow text-white lg:block hidden w-1/6 md:w-4/6">
+                <ul class="menu flex items-end justify-end gap-5">
+                    <li><a href="#" class="block p-5 font-bold hover:underline">Películas</a></li>
+                    <li><a href="index2.html" class="block p-5 font-bold hover:underline">Cines</a></li>
+                    <li><a href="index3.html" class="block p-5 font-bold hover:underline">Promociones</a></li>
+                    <li><a href="index4.html" class="block p-5 font-bold hover:underline">Socio</a></li>
+                    <li><a href="index5.html" class="block p-5 font-bold hover:underline">Dulcería</a></li>
+                    <li><a href="index6.html" class="block p-5 font-bold hover:underline">Corporativo</a></li>
+                    <button href="#" class="my-4 rounded-full transition duration-500" id="modeToggle">Cambiar Modo</button>
+                </ul>
+            </div>
+
+            <div class="block lg:hidden w-1/6 lg:w-4/6 text-black">
+                <a href="#" class="block p-5 font-bold hover" id="mobile-menu">
+                    <img class="mx-auto sm:w-10 md:w-10" src="https://cdn-icons-png.flaticon.com/512/9991/9991219.png" alt="">
+                </a>
+                <ul class="mobile-links hidden w-full absolute z-50 left-0 text-center bg-gray-100">
+                    <li><a href="#" class="block p-5 font-bold hover:underline">Películas</a></li>
+                    <li><a href="index2.html" class="block p-5 font-bold hover:underline">Cines</a></li>
+                    <li><a href="index3.html" class="block p-5 font-bold hover:underline">Promociones</a></li>
+                    <li><a href="index4.html" class="block p-5 font-bold hover:underline">Socio</a></li>
+                    <li><a href="index5.html" class="block p-5 font-bold hover:underline">Dulcería</a></li>
+                    <li><a href="index6.html" class="block p-5 font-bold hover:underline">Corporativo</a></li>                    
+                    <li><a href="#" class="my-4 inline-block rounded-full bg-red-500 font-bold px-4 py-3 hover:bg-amber-300 hover:text-black transition duration-500">Comprar ahora</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!--Botón Wasá -->
+        <a href="https://api.whatsapp.com/send?phone=+51987654321" class="btn-wsp" target="_blank">
+            <i class="fa fa-whatsapp icono"></i>
+            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384023.png" alt="">            
+        </a> 
+
+        <!--Carrusel -->
+        <section  class="Carrusel">
+            <div id="default-carousel" class="relative w-full" data-carousel="slide">
+                <!-- Carousel wrapper -->
+                <div class="relative h-80 overflow-hidden rounded-lg md:h-[600px]">
+                     <!-- Item 1 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://wallpapers.com/images/hd/spider-man-battle-4k-74j87nkc6ozv9gbi.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://s0.smartresize.com/wallpaper/872/1020/HD-wallpaper-2021-avatar-2-films-poster.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://i.blogs.es/065db0/gran-turismo-2023/1366_2000.jpeg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+
+                </div>
+                <!-- Slider indicators -->
+                <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                    <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                    <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                    <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                </div>
+                <!-- Slider controls -->
+                <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                    <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                        <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/>
+                        </svg>
+                        <span class="sr-only">Previous</span>
+                    </span>
+                </button>
+                <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                    <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                        <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+                        </svg>
+                        <span class="sr-only">Next</span>
+                    </span>
+                </button>
+            </div>     
+        </section>
+
+        <section class="Películas">
+            <div class="font-medium text-5xl text-center p-4">
+                <h1>Películas</h1>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                
+                <div class="grid gap-2 p-2 col-span-1 text-center">
+                    <div>
+                        <img class="mx-auto w-72 inline-block bg-gray-400 border-transparent border-8 rounded-3xl hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002185?referenceScheme=HeadOffice&allowPlaceHolder=true" width="100" alt="">
+                        <h1 class="text-center font-bold p-5">Contrato para Matar</h1>
+                        <p class="text-center">Acción, 1h 30min, +14.</p>
+                        <button class="bg-gray-300 rounded-full px-8 py-2 hover:bg-gray-800 hover:text-white mt-3">Detalles</button>
+                    </div>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 text-center">
+                    <div>
+                        <img class="mx-auto w-72 inline-block bg-gray-400 border-transparent border-8 rounded-3xl hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002200?referenceScheme=HeadOffice&allowPlaceHolder=true" width="100" alt="">
+                        <h1 class="text-center font-bold p-5">Look Back: Continúa Dibujando</h1>
+                        <p class="text-center">Anime, 1h 10min, +14.</p>
+                        <button class="bg-gray-300 rounded-full px-8 py-2 hover:bg-gray-800 hover:text-white mt-3">Detalles</button>
+                    </div>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 text-center">
+                    <div>
+                        <img class="mx-auto w-72 inline-block bg-gray-400 border-transparent border-8 rounded-3xl hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002244?referenceScheme=HeadOffice&allowPlaceHolder=true" width="100" alt="">
+                        <h1 class="text-center font-bold p-5">Mascota Jurásica 3</h1>
+                        <p class="text-center">Aventura, 1h 30min, APT.</p>
+                        <button class="bg-gray-300 rounded-full px-8 py-2 hover:bg-gray-800 hover:text-white mt-3">Detalles</button>
+                    </div>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 text-center">
+                    <div>
+                        <img class="mx-auto w-72 inline-block bg-gray-400 border-transparent border-8 rounded-3xl hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002194?referenceScheme=HeadOffice&allowPlaceHolder=true" width="100" alt="">
+                        <h1 class="text-center font-bold p-5">El Plan Del Asesino</h1>
+                        <p class="text-center">Acción, 2h, +14.</p>
+                        <button class="bg-gray-300 rounded-full px-8 py-2 hover:bg-gray-800 hover:text-white mt-3">Detalles</button>
+                    </div>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 text-center">
+                    <div>
+                        <img class="mx-auto w-72 inline-block bg-gray-400 border-transparent border-8 rounded-3xl hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002037?referenceScheme=HeadOffice&allowPlaceHolder=true" width="100" alt="">
+                        <h1 class="text-center font-bold p-5">Guasón 2: Folie À Deux</h1>
+                        <p class="text-center">Drama, 2h 30min, +14.
+                        </p>
+                        <button class="bg-gray-300 rounded-full px-8 py-2 hover:bg-gray-800 hover:text-white mt-3">Detalles</button>
+                    </div>
+                </div>
+                
+                <div class="grid gap-2 p-2 col-span-1 text-center">
+                    <div>
+                        <img class="mx-auto w-72 inline-block bg-gray-400 border-transparent border-8 rounded-3xl hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002207?referenceScheme=HeadOffice&allowPlaceHolder=true" width="100" alt="">
+                        <h1 class="text-center font-bold p-5">Hellboy: The Crooked Man</h1>
+                        <p class="text-center">Acción, 1h 40min, +14.</p>
+                        <button class="bg-gray-300 rounded-full px-8 py-2 hover:bg-gray-800 hover:text-white mt-3">Detalles</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    <!--<section class="Socio place-items-center bg-white mt-7">--> 
+        <div class="flex flex-wrap place-content-around mt-7">
+            <div class="m-6">
+                <h1 class="text-3xl xl:hidden text-blue-900 font-bold text-center">Bienvenido a Cineplanet</h1>
+                <img src="https://cdnpe.cineplanet.com.pe/assets/6b832017-8716-4572-9ec1-2037324a388c" alt="">
+            </div>
+
+            <div class="m-6 place-items-center">
+                <h1 class="text-3xl xl:text-6xl text-blue-900 font-bold text-center hidden xl:block">Bienvenido a Cineplanet</h1>
+                <p class="text-justify my-3">Estas listo para vivir la más grande experiencia y disfrutar los mejores beneficios? <u><a href="">Socio Cineplanet</a></u> es el programa que esperabas.</p>
+                <button class="m-5 bg-red-600 text-white rounded-full px-8 py-2 hover:bg-red-800 mt-3 hover:shadow-[0_4px_6px_rgba(255,0,0,0.3)]">Únete</button>
+                <button class="m-5 border-blue-900 border-2 text-blue-600 rounded-full px-8 py-2 mt-3 hover:shadow-[0_4px_6px_rgba(255,0,0,0.3)]">Ver más</button>
+            </div>
+        </div>
+    <!--</section> -->    
+
+    <!-- Footer -->
+        <section class="footer bg-blue-950 mt-10 place-items-center">
+            <div class="md:flex md:justify-between gap-3">
+
+                <div class="flex flex-col gap-2 p-4 text-white">
+                    <p class="font-bold text-xl pb-4">Nosotros</p>
+                    <p class="p-2">Conócenos</p>
+                    <p class="p-2">Trabaja con nosotros</p>
+                    <p class="p-2">Ventas Corporativas</p>
+                    <p class="p-2">Memoria de Gestión de Sostenibilidad</p>
+                    <img class="w-52 mt-4" src="https://www.cineplanet.com.pe/images/huellacarbono23.png" alt="">
+                </div>
+
+                <div class="flex flex-col gap-2 p-4 text-white">
+                    <p class="font-bold text-xl pb-4">Atención al cliente</p>
+                    <p class="p-2">Ver mi boleta electrónica</p>
+                    <p class="p-2">Ver lista de productos permitidos</p>  
+                </div>
+
+                <div class="flex flex-col gap-2 p-4 text-white">
+                    <p class="font-bold text-xl pb-4">Políticas y condiciones</p>
+                    <p class="p-2">Política de SST</p>
+                    <p class="p-2">Política de Sostenibilidad</p>
+                    <p class="p-2">Política de Diversidad e inclusión</p>
+                    <p class="p-2">Política de Privacidad</p>
+                    <p class="p-2">Condiciones de uso y seguridad</p>
+                    <p class="p-2">Reglas de convivencia</p>
+                    <p class="p-2">Términos y condiciones</p>
+                </div>
+            </div>
+        </section> 
+        
+        <section class="bg-red-500 h-2"> 
+        </section>
+
+        <section class="bg-white place-items-center">
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 md:flex md:justify-between gap-3">
+                
+                <div class="justify-center inline-flex items-center gap-2 p-4 text-black">
+                    <p class="p-2">Síguenos en</p>
+                    <img class="w-36" src="https://img.freepik.com/vector-premium/logotipo-marcas-medios-sociales-youtube-facebook-instagram-twitter-iconos_628407-1964.jpg?w=1380" alt="Redes sociales">
+                </div>
+
+                <div class="justify-center inline-flex items-center gap-2 p-4 text-black">
+                    <p class="p-2">Descarga la app:</p>
+                    <img class="w-6" src="https://cdn-icons-png.flaticon.com/256/104/104089.png" alt="">
+                    <img class="w-6" src="https://static-00.iconduck.com/assets.00/app-store-icon-1760x2048-2rb6f013.png" alt="">
+                </div>
+
+                <div class="justify-center inline-flex items-center gap-2 p-4 text-black">
+                        <img class="w-10" src="https://elementi.me/wp-content/uploads/2020/08/Libro-de-reclamaciones-Azul-300x300.png" alt="libro de reclamaciones">
+                    <p class="p-2">Libro de reclamaciones</p>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const menuButton = document.querySelector('#mobile-menu');
+        menuButton.addEventListener('click',e => {
+            const menu = document.querySelector('.mobile-links');
+
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@1.4.6/dist/flowbite.js"></script>      <!--Carrusel-->
+    <script src="script.js" defer></script> <!-- Script para Whatsapp y modo oscuro-->
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cines-Cineplanet</title>
+    <script src="https://cdn.tailwindcss.com"></script>    
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="bg-gray-50 light-mode">
+
+    <div class="mx-auto">
+        <nav class="bg-blue-950 flex justify-between lg:justify-start items-center">
+            <div class="logo p-2 w-1/6">
+                <img src="https://cdn6.aptoide.com/imgs/c/0/e/c0e3627c70e43ad5abf3925cc0afaa15_fgraphic.jpg" width="150" alt="">
+            </div>
+
+            <div class="links flex-grow text-white lg:block hidden w-1/6 md:w-4/6">
+                <ul class="menu flex items-end justify-end gap-5">
+                    <li><a href="index.html" class="block p-5 font-bold hover:underline">Películas</a></li>
+                    <li><a href="#" class="block p-5 font-bold hover:underline">Cines</a></li>
+                    <li><a href="index3.html" class="block p-5 font-bold hover:underline">Promociones</a></li>
+                    <li><a href="index4.html" class="block p-5 font-bold hover:underline">Socio</a></li>
+                    <li><a href="index5.html" class="block p-5 font-bold hover:underline">Dulcería</a></li>
+                    <li><a href="index6.html" class="block p-5 font-bold hover:underline">Corporativo</a></li>
+                    <button href="#" class="my-4 rounded-full transition duration-500" id="modeToggle">Cambiar Modo</button>
+                </ul>
+            </div>
+
+            <div class="block lg:hidden w-1/6 lg:w-4/6 text-black">
+                <a href="#" class="block p-5 font-bold hover" id="mobile-menu">
+                    <img class="mx-auto sm:w-10 md:w-10" src="https://cdn-icons-png.flaticon.com/512/9991/9991219.png" alt="">
+                </a>
+
+                <ul class="mobile-links hidden w-full absolute z-50 left-0 text-center bg-gray-100">
+                    <li><a href="index.html" class="block p-5 font-bold hover:underline">Películas</a></li>
+                    <li><a href="#" class="block p-5 font-bold hover:underline">Cines</a></li>
+                    <li><a href="index3.html" class="block p-5 font-bold hover:underline">Promociones</a></li>
+                    <li><a href="index4.html" class="block p-5 font-bold hover:underline">Socio</a></li>
+                    <li><a href="index5.html" class="block p-5 font-bold hover:underline">Dulcería</a></li>
+                    <li><a href="index6.html" class="block p-5 font-bold hover:underline">Corporativo</a></li>                    
+                    <li><a href="#" class="my-4 inline-block rounded-full bg-red-500 font-bold px-4 py-3 hover:bg-amber-300 hover:text-black transition duration-500">Comprar ahora</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!--   Cines  -->
+        <section class="Cines">
+            <div class="font-medium text-5xl text-center p-4 my-2">
+                <h1>Cines</h1>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 items-center p-2">
+                
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/77a68319-ab16-4888-b287-7a8235d6fb52" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Alcazar</h1>
+                    <p>Av. Santa Cruz 814-816</p>
+                    <p>2D, REGULAR, 3D</p>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/92264a76-78f6-44ad-b1c4-291a0f9d87dd" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Arequipa Mall Plaza</h1>
+                    <p>Av. Ejercito 793 Cayma</p>
+                    <p>2D, 3D, REGULAR</p>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/93f48567-0768-4837-982b-3ffc23a4ed07" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Arequipa Paseo Central</h1>
+                    <p>Av. Arturo Ibañez S/N</p>
+                    <p>2D, REGULAR</p>                    
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/53d13688-8a99-4eb5-a887-c963ac4d1f43" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Arequipa Real Plaza</h1>
+                    <p>Av. Ejercito 1009 Cayma</p>
+                    <p>2D, REGULAR, 3D</p>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/39a913aa-e8a7-4c46-8378-b926c6a79096" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Brasil</h1>
+                    <p>Av. Brasil 714 - 792 Piso 3</p>
+                    <p>2D, REGULAR, 3D</p>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/d42744e1-44d1-4a3b-99cf-03a390b90789" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Cajamarca</h1>
+                    <p>Av. Vía de Evitamiento Norte</p>
+                    <p>2D, REGULAR, 3D</p>                    
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/7dfdd997-bc46-4024-b517-687ca940a6db" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Caminos del Inca</h1>
+                    <p>Av Caminos del Inca 241 Int401</p>
+                    <p>2D, 3D, REGULAR</p>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/90233880-a4c6-45d0-810a-89bcdc0c6326" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Canto Grande</h1>
+                    <p>AV CANTO GRANDE MZ.A LT.15</p>
+                    <p>2D, REGULAR</p>
+                </div>
+
+                <div class="grid gap-2 p-2 col-span-1 justify-center">
+                    <img class="w-72 inline-block bg-gray-400 border-transparent border-8 hover:border-white transition duration-200 hover:drop-shadow-2xl hover:translate-y-1 hover:scale-105" src="https://cdnpe.cineplanet.com.pe/assets/791cd300-a51f-4ab1-a3e3-0b1e2b36909f" width="100" alt="">
+                    <h1 class="font-bold text-lg">CP Centro Civico</h1>
+                    <p>Av. Inca Garcilazo de la Vega</p>
+                    <p>2D, REGULAR, 3D</p>                    
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Ícono de whatsapp -->
+        <a href="https://api.whatsapp.com/send?phone=+51987654321" class="btn-wsp" target="_blank">
+            <i class="fa fa-whatsapp icono"></i>
+            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384023.png" alt="">
+        </a> 
+
+        <section class="footer bg-blue-950 mt-10 place-items-center">
+            <div class="md:flex md:justify-between gap-3">
+    
+                <div class="flex flex-col gap-2 p-4 text-white">
+                    <p class="font-bold text-xl pb-4">Nosotros</p>
+                    <p class="p-2">Conócenos</p>
+                    <p class="p-2">Trabaja con nosotros</p>
+                    <p class="p-2">Ventas corporativas</p>
+                    <p class="p-2">Memoria de Gestión de Sostenibilidad</p>
+                    <img class="w-52 mt-4" src="https://www.cineplanet.com.pe/images/huellacarbono23.png" alt="">
+                </div>
+
+                <div class="flex flex-col gap-2 p-4 text-white">
+                    <p class="font-bold text-xl pb-4">Atención al cliente</p>
+                    <p class="p-2">Ver mi boleta electrónica</p>
+                    <p class="p-2">Ver lista de productos permitidos</p>  
+                </div>
+
+                <div class="flex flex-col gap-2 p-4 text-white">
+                    <p class="font-bold text-xl pb-4">Políticas y condiciones</p>
+                    <p class="p-2">Política de SST</p>
+                    <p class="p-2">Política de Sostenibilidad</p>
+                    <p class="p-2">Política de Diversidad e inclusión</p>
+                    <p class="p-2">Política de Privacidad</p>
+                    <p class="p-2">Condiciones de uso y seguridad</p>
+                    <p class="p-2">Reglas de convivencia</p>
+                    <p class="p-2">Términos y condiciones</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-red-500 h-2"> 
+        </section>
+
+        <section class="bg-white place-items-center">
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 md:flex md:justify-between gap-3">
+                
+                <div class="justify-center inline-flex items-center gap-2 p-4 text-black">
+                    <p class="p-2">Síguenos en</p>
+                    <img class="w-36" src="https://img.freepik.com/vector-premium/logotipo-marcas-medios-sociales-youtube-facebook-instagram-twitter-iconos_628407-1964.jpg?w=1380" alt="Redes sociales">
+                </div>
+
+                <div class="justify-center inline-flex items-center gap-2 p-4 text-black">
+                    <p class="p-2">Descarga la app:</p>
+                    <img class="w-6" src="https://cdn-icons-png.flaticon.com/256/104/104089.png" alt="">
+                    <img class="w-6" src="https://static-00.iconduck.com/assets.00/app-store-icon-1760x2048-2rb6f013.png" alt="">
+                </div>
+
+                <div class="justify-center inline-flex items-center gap-2 p-4 text-black">
+                        <img class="w-10" src="https://elementi.me/wp-content/uploads/2020/08/Libro-de-reclamaciones-Azul-300x300.png" alt="libro de reclamaciones">
+                    <p class="p-2">Libro de reclamaciones</p>
+                </div>
+
+            </div>
+        </section>       
+    </div>
+    
+    <script>
+        const menuButton = document.querySelector('#mobile-menu');
+        menuButton.addEventListener('click',e => {
+            const menu = document.querySelector('.mobile-links');
+
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
